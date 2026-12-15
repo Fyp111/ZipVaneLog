@@ -1,5 +1,7 @@
 # ZipVaneLog
 
+[![CI](https://github.com/Fyp111/ZipVaneLog/actions/workflows/ci.yml/badge.svg)](https://github.com/Fyp111/ZipVaneLog/actions/workflows/ci.yml)
+
 零依赖的 Swift 日志库（SPM），基于 Logger.swift 参考实现整理，支持多级别记录、控制台输出、文件落盘与自动轮转。
 
 ## 定位（先看这里）
