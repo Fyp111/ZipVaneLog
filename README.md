@@ -6,7 +6,7 @@
 
 ```swift
 dependencies: [
-    .package(path: "../ZipVaneLog")
+    .package(url: "https://github.com/fuyunpeng/ZipVaneLog.git", from: "0.1.0")
 ],
 targets: [
     .target(name: "MyTarget", dependencies: ["ZipVaneLog"])
